@@ -1,6 +1,6 @@
 ### Bienvenue au wiki de Vente-en-ligne!
 
-[Guide du développeur](https:/github.com/Aigles/Vente-en-ligne/wiki/guide-du-developpeur)
+[Guide du développeur](https://github.com/Aigles/Vente-en-ligne/wiki/guide-du-developpeur)
 
 ### Définition de "Terminé"
 #### Pour les fonctionnalités
