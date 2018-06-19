@@ -2,8 +2,8 @@
 
 ## Liste des éléments requis pour développer et maintenir l'application Vente-en-ligne
 1. Un ordinateur equipé d'un windows10 64 bits est requis pour l'instalation de ces outils. 
-1. VSCode, v1.22.1 IDE (Integrated développement environnement) utilisé pour le développement de l’API.
-     .[Visual Studio Code](htpps://code.visualstudio.com)
+1. VSCode, v1.22.1 IDE (Integrated développement environnement) utilisé pour le développement de l’API.</br>
+     [Visual Studio Code](https://code.visualstudio.com)
 1. Sublime TEXT, 3.0 IDE (Integrated développement environnement) utilisé pour le développement de l’application web.
 1. GitHub Gestion des versions du code, Gestion du carnet de produit, Rédaction du Guide du développeur
 1. Google-Sheet (G-Sheet) Consigner les rapports de suivi, le carnet des obstacles et le registre des risques.
