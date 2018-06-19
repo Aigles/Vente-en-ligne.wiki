@@ -1,18 +1,26 @@
 # Guide du développeur
 
 ## Liste des éléments requis pour développer et maintenir l'application Vente-en-ligne
-1. Un ordinateur equipé d'un windows7,8,10 ou linux est requis pour l'instalation de ces outils. 
+Cette section comporte les éléments de base pour développer l'application vente-en-ligne. D'abord il nous faut un ordinateur equipé des élements suivants: memoires Ram Quatres (4) GB, Vitesse processeur 2GHz, Capacité disque dur 300 GB au maximum,un système d'exploitation windows7,8,10 ou linux est requis pour l'instalation des outils suivants. 
+
 1. VSCode, v1.22.1 IDE (Integrated développement environnement) utilisé pour le développement de l’API.<br/>
-   Lien vers son téléchargement [Visual Studio Code](https://code.visualstudio.com)  
-1. Sublime TEXT, 3.0 IDE (Integrated développement environnement) utilisé pour le développement de l’application web.<br/> Lien vers son téléchargement [Sublime  Text](https://www.sublimetext.com/3) 
+   Lien vers son téléchargement et documentation [Visual Studio Code](https://code.visualstudio.com)  
+
+1. Sublime TEXT, 3.0 IDE (Integrated développement environnement) utilisé pour le développement de l’application web.<br/> Lien vers son téléchargement et documentation [Sublime  Text](https://www.sublimetext.com/3) 
+
 1. GitHub Gestion des versions du code, Gestion du carnet de produit, Rédaction du Guide du développeur<br/>
-Lien vers son téléchargement [Github](https://github.com)
-1. MS Excel v2010 ou plus Consigner les rapports de suivi, le carnet des obstacles et le registre des risques, générer le Sunset Graph.
+Lien vers son téléchargement et documentation [Github](https://github.com)
+
+1. MS-Word v2010 ou plus Outil principal de traitement de texte.<br/> MS Excel v2010 ou plus Consigner les rapports de suivi, le carnet des obstacles et le registre des risques, générer le Sunset Graph. Lien vers son téléchargement et documentation [Microsoft](https://products.office.com/en/office-2010)
+
 1. Chrome/Firefox/ v67.0.3396.87/v60.0.2 Navigateur utilisé pour tester notre site web.
-1. Golang Langage de programmation utilisée pour  la création de notre  API. <br/> Lien vers son téléchargement [Golang](https://golang.org)
-1. MS-Word v2010 ou plus Outil principal de traitement de texte.
-1. Xamp/wamp v3.2.2/ Outil utilisé pour la création de la base de donné, pour l’exécution du serveur apache.<br/> Lien vers son téléchargement [Xampp](https://www.apachefriends.org/index.html)
-1. Git v2.16.1. windows.1 Pour l’exécution de l’API, travailler en collaboration.<br/> Lien vers son téléchargement  [Git](https://git-scm.com) 
+
+1. Golang Langage de programmation utilisée pour  la création de notre  API. <br/> Lien vers son téléchargement et documentation[Golang](https://golang.org)
+
+1. Xamp/wamp v3.2.2/ Outil utilisé pour la création de la base de donné, pour l’exécution du serveur apache.<br/> Lien vers son téléchargement et documentation [Xampp](https://www.apachefriends.org/index.html)
+
+1. Git v2.16.1. windows.1 Pour l’exécution de l’API, travailler en collaboration.<br/> Lien vers son téléchargement et documentation  [Git](https://git-scm.com) 
+
 1. SonarQube, v7.0: Outil d’analyse de code qui permet de détecter automatiquement des erreurs et de mesurer la couverture de test.
 
 ## Procédure pour compiler l'application
