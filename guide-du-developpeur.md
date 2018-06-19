@@ -9,7 +9,7 @@ Cette section comporte les éléments de base pour développer l'application ven
 1. Sublime TEXT, 3.0 IDE (Integrated développement environnement) utilisé pour le développement de l’application web.<br/> Lien vers son téléchargement et documentation [Sublime  Text](https://www.sublimetext.com/3) 
 
 1. GitHub Gestion des versions du code, Gestion du carnet de produit, Rédaction du Guide du développeur<br/>
-Lien vers son téléchargement et documentation [Github](https://github.com)
+Lien  [Github](https://github.com)
 
 1. MS-Word v2010 ou plus Outil principal de traitement de texte.<br/> MS Excel v2010 ou plus Consigner les rapports de suivi, le carnet des obstacles et le registre des risques, générer le Sunset Graph. Lien vers son téléchargement et documentation [Microsoft](https://products.office.com/en/office-2010)
 
