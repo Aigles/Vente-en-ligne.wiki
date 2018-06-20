@@ -15,7 +15,7 @@ Lien  [Github](https://github.com/Aigles/Vente-en-ligne)
 
 1. Chrome/Firefox/ v67.0.3396.87/v60.0.2 Navigateur utilisé pour tester notre site web.
 
-1. Golang v1.10 Langage de programmation utilisée pour  la création de notre  API. <br/> Lien vers son téléchargement et sa documentation [Golang](https://golang.org) et sa documentation [Golang Instalation](https://golang.org/doc/install)
+1. Golang v1.10 Langage de programmation utilisée pour  la création de notre  API. <br/> Lien vers son téléchargement  [Golang](https://golang.org) et sa documentation [Golang Instalation](https://golang.org/doc/install)
 
 1. Xamp/wamp v3.2.2/ Outil utilisé pour la création de la base de donné, pour l’exécution du serveur apache.<br/> Lien vers son téléchargement et sa documentation [Xampp](https://www.apachefriends.org/index.html)
 
@@ -24,14 +24,15 @@ Lien  [Github](https://github.com/Aigles/Vente-en-ligne)
 1. SonarQube, v7.0: Outil d’analyse de code qui permet de détecter automatiquement des erreurs et de mesurer la couverture de test.<br/>
 ## Procédure pour obtenir une copie du code
 
-Maintenant que les outils sont installés, d’abord il faut un Compte GitHub. L'administrateur du projet dans GitHub doit ajouter votre compte GitHub en tant que "Collaborator" (onglet "Settings", Menu "Collaborators"). Ensuite, il va  etre capable de télécharger le projet en format zippé et le déposer dans le repertoire htdocs du Xampp ou www du Wamp. Puis transformer le projet en depot git ce qui lui permet d;effectuer certaines commandes, telles que :<br/>
+Maintenant que les outils sont installés, d’abord il faut un Compte GitHub. L'administrateur du projet dans GitHub doit ajouter votre compte GitHub en tant que "Collaborator" (onglet "Settings", Menu "Collaborators"). Ensuite, il va  etre capable de télécharger le projet en format zippé et le déposer dans le repertoire htdocs du Xampp ou www du Wamp. Puis transformer le projet en depot git ce qui lui permet d'effectuer certaines commandes, telles que :<br/>
 Git init : Initialisation d'un dépôt Git dans un répertoire existant.<br/>
 Git pull : permettre  d’avoir les dernieres modifications faites par les autres développeurs.<br/>
+Git status : <br/>
+Git Add -A : <br/>
+Git commit -m "information necessaire": <br/>
 Git push : permettre aux autres  developpeurs de voir vos dernieres modifications.<br/>
-Git Add  : <br/>
-Git commit : <br/>
 Git merge : <br/>
-Enfin, il utiliserait l’ editeur Sublime ou VScode pour modifier les codes, et son serveur appache pour visualiser ses changements.
+Enfin, il utiliserait l’ editeur Sublime text ou VScode pour modifier les codes, et son serveur apache pour visualiser ses changements.
 
 ## Procédure pour compiler l'application
 
