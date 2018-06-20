@@ -21,10 +21,19 @@ Lien  [Github](https://github.com/Aigles/Vente-en-ligne)
 
 1. Git v2.16.1. windows.1 Pour l’exécution de l’API, travailler en collaboration.<br/> Lien vers son téléchargement   [Git](https://git-scm.com) 
 
-1. SonarQube, v7.0: Outil d’analyse de code qui permet de détecter automatiquement des erreurs et de mesurer la couverture de test.
+1. SonarQube, v7.0: Outil d’analyse de code qui permet de détecter automatiquement des erreurs et de mesurer la couverture de test.<br/>
+## Procédure pour obtenir une copie du code
+
+Maintenant que les outils sont installés, d’abord un Compte GitHub. L'administrateur du projet dans GitHub doit ajouter votre compte GitHub en tant que "Collaborator" (onglet "Settings", Menu "Collaborators"). Ensuite, il va  etre capable de télécharger le projet en format zippé et le déposer dans le repertoire htdocs du Xampp ou www du Wamp. Puis transformer le projet en depot git ce qui lui permet d;effectuer certaines commandes, telles que :<br/>
+Git pull : permettre  d’avoir les dernieres modifications faites par les autres développeurs.<br/>
+Git push : permettre aux autres  developpeurs de voir vos dernieres modifications.<br/>
+Git Add : <br/>
+Git commit : <br/>
+Git merge : <br/>
+Enfin, il utiliserait l’ editeur Sublime ou VScode pour modifier les codes, et son serveur appache pour visualiser ses changements.
 
 ## Procédure pour compiler l'application
-Compte GitHub. L'administrateur du projet dans GitHub doit ajouter votre compte GitHub en tant que "Collaborator" (onglet "Settings", Menu "Collaborators")
+
 ## Procédure pour déployer l'application
 
 ## Procédure pour tester l'application
