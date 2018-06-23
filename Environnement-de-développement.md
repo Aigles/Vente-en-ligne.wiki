@@ -25,10 +25,6 @@ Lien  [Github](https://github.com/Aigles/Vente-en-ligne)
 
 
 
-
-
-
-
 ***
 
 ***
