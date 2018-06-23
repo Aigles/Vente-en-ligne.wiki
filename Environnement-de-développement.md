@@ -24,7 +24,7 @@ Lien  [Github](https://github.com/Aigles/Vente-en-ligne)
 
 
 
-## Procédure pour déployer l'application
+
 
 ## Procédure pour tester l'application
 
