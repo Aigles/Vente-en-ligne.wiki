@@ -26,13 +26,8 @@ Lien  [Github](https://github.com/Aigles/Vente-en-ligne)
 
 
 
-## Procédure pour tester l'application
 
-***
 
-***
-
-***
 
 ***
 
