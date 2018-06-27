@@ -26,3 +26,8 @@
 
 
 Les principaux outils (Enviroonement de developpement)[https://github.com/Aigles/Vente-en-ligne/wiki/Environnement-de-d%C3%A9veloppement]
+
+
+
+|-------------------|---------------|---------------|
+| outil | Version |
