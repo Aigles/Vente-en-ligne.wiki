@@ -1,9 +1,8 @@
 ### Bienvenue au wiki de Vente-en-ligne!
 
-[Guide du développeur](https://github.com/Aigles/Vente-en-ligne/wiki/guide-du-developpeur)
-
-Les principaux outils [Enviroonement de developpement](https://github.com/Aigles/Vente-en-ligne/wiki/Environnement-de-d%C3%A9veloppement)
-
+Ce manuel est intitulé GUIDE DE DEVELOPPEUR, il va permettre aux développeurs de comprendre comment fonctionne Vente-en-ligne et permettre les développeurs qui auront à faire la maintenance ont besoin d’être “guidés” pour pouvoir être capable de faire cette maintenance le plus vite possible et le plus efficacement possible.
+1. [Environement de developpement](https://github.com/Aigles/Vente-en-ligne/wiki/Environnement-de-d%C3%A9veloppement)
+1. [Procédure pour obtenir une copie du code source](https://github.com/Aigles/Vente-en-ligne/wiki/Proc%C3%A9dure-pour-obtenir-une-copie-du-code)
 ### Définition de "Terminé"
 #### Pour les fonctionnalités
 - Une révision du code a été effectuée par deux des membres de l'équipe pour s'assurer que le code source respecte les cinq principes fondamentaux du terme [SOLID](https://dave.cheney.net/2016/08/20/solid-go-design) (Object-oriented design) qui sont :
