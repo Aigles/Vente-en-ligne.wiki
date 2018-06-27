@@ -1,1 +1,1 @@
-## Procédure pour déployer l'application
+## Procédure pour déployer l’exécutable
