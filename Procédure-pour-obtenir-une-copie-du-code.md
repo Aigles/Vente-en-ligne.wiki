@@ -5,7 +5,7 @@ git init : Initialisation d'un dépôt Git dans un répertoire existant.<br/>
 git pull : Mettre à jour le dépôt local.<br/>
 git status : Status des fichiers <br/>
 git add -a : Ajoute tous les fichiers nouveaux ou modifiés. <br/>
-git commit -m : Stocke les changements de l’Index dans le dépôt avec message comme commentaire de commit. <br/>
+git commit -m " message ": Stocke les changements de l’Index dans le dépôt avec message comme commentaire de commit. <br/>
 git push : Envoyer ses commits vers le dépôt distant.<br/>
 git merge : <br/>
 Enfin, il utiliserait l’ editeur Sublime text ou VScode pour modifier les codes, et son serveur apache pour visualiser ses changements.
