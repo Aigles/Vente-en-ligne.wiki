@@ -1,6 +1,7 @@
 ## Procédure pour obtenir une copie du code
 
 Maintenant que les outils sont installés, d’abord il faut que le développeur ait un Compte GitHub. L'administrateur du projet dans GitHub doit ajouter votre compte GitHub en tant que "Collaborator" (onglet "Settings", Menu "Collaborators"). Ensuite, il va  être capable de télécharger le projet en format zippé et le déposer dans le repertoire htdocs du Xampp ou www du Wamp. Puis transformer le projet en depot git ce qui lui permet d'effectuer certaines commandes. Voici les commandes de bases qu'il faut savoir :<br/>
+git clone https://github.com/Aigles/Vente-en-ligne.git : permet de telecharger une copie du code. <br/>
 git init : Initialisation d'un dépôt Git dans un répertoire existant.<br/>
 git pull : Mettre à jour le dépôt local.<br/>
 git status : Status des fichiers <br/>
