@@ -7,7 +7,7 @@ Ce manuel est intitulé GUIDE DE DEVELOPPEUR, il va permettre aux développeurs 
 1. [Environnements de déploiement](https://github.com/Aigles/Vente-en-ligne/wiki/Environnements-de-d%C3%A9ploiement)
 1. [Procédure pour déployer l’exécutable](https://github.com/Aigles/Vente-en-ligne/wiki/Proc%C3%A9dure-pour-d%C3%A9ployer-l%E2%80%99ex%C3%A9cutable)
 1. [L’architecture de l’application](https://github.com/Aigles/Vente-en-ligne/wiki/Architecture-de-l%E2%80%99application)
-1. [Norme de programmation]
+1. [Norme de programmation](https://github.com/Aigles/Vente-en-ligne/wiki/Norme-de-programmation)
 ### Définition de "Terminé"
 #### Pour les fonctionnalités
 - Une révision du code a été effectuée par deux des membres de l'équipe pour s'assurer que le code source respecte les cinq principes fondamentaux du terme [SOLID](https://dave.cheney.net/2016/08/20/solid-go-design) (Object-oriented design) qui sont :
