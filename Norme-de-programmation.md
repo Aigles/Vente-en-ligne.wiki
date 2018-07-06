@@ -1,4 +1,5 @@
 ## **La nomenclature des fichiers,méthodes, variables**
+
  **Les variables et les méthodes**
 Le nom d'une variable ou d'une fonction est significatif et précis.
 
@@ -6,7 +7,7 @@ Le nom d'une variable ou d'une fonction est significatif et précis.
 Le nom des fichiers correspond a sa fonction dans l'application.
 
 
-**## Les conventions de programmation et de design**
+## ** Les conventions de programmation et de design**
  Nous avions adopté les cinq principes fondamentaux du terme SOLID (Object-oriented design) qui sont :
 1. Principe de responsabilité unique.
 1. Principe ouvert/fermé.
