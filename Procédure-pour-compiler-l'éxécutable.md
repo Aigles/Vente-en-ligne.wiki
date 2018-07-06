@@ -10,9 +10,10 @@ NB : si vous utilisez (wamp server), les services apache et mysql seront demarre
 1.	Ouvrir le navigateur et entrer votre adresse local suivi du nom de votre repertoire de travail pour lancer l'application par exemple : http://localhost/github/ventegithub/13orcollection/<br />
 ### Est-ce qu’elle compile? 
 <br />
-non elle ne compile pas <br/>
+non elle ne compile pas 
+<br/>
 ### A-t-on toutes les composantes? 
 <br />
 ### Nous manque-t-il une librairie? 
 <br />
-### ## Nos variables d’environnement ont-elles toutes été ajustées adéquatement?
+### Nos variables d’environnement ont-elles toutes été ajustées adéquatement?
