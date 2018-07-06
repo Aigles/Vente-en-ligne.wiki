@@ -7,8 +7,8 @@ Dans cette partie, nous allons vous indiquer les différents environnements util
 
 1. un serveur de production (la destination ultime de l’exécutable):La version final de l'application est hébergé sur notre propre serveur en ligne.
 
-### **Ses caractéristiques :** 
-processeur 2.00 GHZ minimum
-système d’exploitation :Linux
-RAM : 4 GB 
-espace disque minimal requis: 250 GB
+### **Les caractéristiques requises pour un serveur :** 
+1. processeur 2.00 GHZ minimum
+1. système d’exploitation :Linux, Windows
+1. RAM : 4 GB 
+1. espace disque minimal requis: 350 GB
