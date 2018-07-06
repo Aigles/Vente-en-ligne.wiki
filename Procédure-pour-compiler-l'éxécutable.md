@@ -9,15 +9,19 @@ Quand on met la main sur une copie du code, la première chose qu’on a besoin 
 NB : si vous utilisez (wamp server), les services apache et mysql seront démarré automatiquement au démarrage de celui ci
 1.	Ouvrir le navigateur et entrer votre adresse local suivi du nom de votre répertoire de travail pour lancer l'application par exemple : http://localhost/github/ventegithub/13orcollection/<br />
 ### Est-ce qu’elle compile?
-non
+Non
 <br />
-Non elle ne compile pas <br/>
+Elle ne compile pas <br/>
 ### A-t-on toutes les composantes? 
 Non
 <br />
 On n’a pas toutes les composantes <br/>
 ### Nous manque-t-il une librairie? 
+Oui
 <br />
-Oui il nous manque la librairie gopkg.in pour lancer l’API correctement 
+Il nous manque la librairie gopkg.in pour lancer l’API correctement 
 <br />
 ### Nos variables d’environnement ont-elles toutes été ajustées adéquatement?
+oui
+<br/>
+
