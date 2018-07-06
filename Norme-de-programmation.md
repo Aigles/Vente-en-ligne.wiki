@@ -1,9 +1,9 @@
 ## **La nomenclature des fichiers,méthodes, variables**
 
- **Les variables et les méthodes**
+ **Les variables et les méthodes** :
 Le nom d'une variable ou d'une fonction est significatif et précis.
 
- ** Les fichiers**
+ **Les fichiers** :
 Le nom des fichiers correspond a sa fonction dans l'application.
 
 
