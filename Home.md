@@ -3,7 +3,7 @@
 Ce manuel est intitulé GUIDE DE DEVELOPPEUR, il va permettre aux développeurs de comprendre comment fonctionne Vente-en-ligne et permettre aux développeurs qui auront à faire la maintenance  d’être “guidés” pour pouvoir être capable de faire cette maintenance le plus vite possible et le plus efficacement possible.
 1. [Environnement de developpement](https://github.com/Aigles/Vente-en-ligne/wiki/Environnement-de-d%C3%A9veloppement)
 1. [Procédure pour obtenir une copie du code source](https://github.com/Aigles/Vente-en-ligne/wiki/Proc%C3%A9dure-pour-obtenir-une-copie-du-code)
-1. [Procédure pour compiler l’exécutable] (https://github.com/Aigles/Vente-en-ligne/wiki/Proc%C3%A9dure-pour-compiler-l'%C3%A9x%C3%A9cutable)
+1. [Procédure pour compiler l’exécutable](https://github.com/Aigles/Vente-en-ligne/wiki/Proc%C3%A9dure-pour-compiler-l'%C3%A9x%C3%A9cutable)
 1. [Environnements de déploiement]
 1. [Procédure pour déployer l’exécutable]
 1. [L’architecture de l’application]
