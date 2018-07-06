@@ -8,7 +8,7 @@ Quand on met la main sur une copie du code, la première chose qu’on a besoin 
 1.	Lancer l’API.
 1.	Démarrer le serveur de base de données. <br />
 NB : si vous utilisez (wamp server), les services apache et mysql seront démarré automatiquement au démarrage de celui ci
-1.	Ouvrir le navigateur et entrer votre adresse local suivi du nom de votre répertoire de travail pour lancer l'application par exemple : http://localhost/github/ventegithub/13orcollection/<br />
+1.	Ouvrir le navigateur et entrer votre adresse local suivi du nom de votre répertoire de travail pour lancer l'application par exemple : http://localhost/vente-en-ligne/<br />
 ### Est-ce qu’elle compile?
 Oui
 <br />
