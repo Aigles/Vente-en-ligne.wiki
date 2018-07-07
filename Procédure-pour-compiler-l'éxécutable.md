@@ -6,13 +6,11 @@ Quand on met la main sur une copie du code, la première chose qu’on a besoin 
 1.	Démarrer le serveur apache.  
 1.	Lancer l’API 
 1.	Démarrer le serveur de base de données.
-1.	importer le fichier « aigle_vente_en_ligne.sql » dans le serveur de base de données qui est la base de données de l’application 
- <br />
+1.	importer le fichier « aigle_vente_en_ligne.sql » dans le serveur de base de données qui est la base de données de l’application  <br />
 NB : si vous utilisez (wamp server), les services apache et mysql seront démarrés automatiquement au démarrage.
 1.	Ouvrir le navigateur et entrer votre adresse locale suivi du nom de votre répertoire de travail pour lancer l'application par exemple : http://localhost/vente-en-ligne/<br />
 ### Est-ce qu’elle compile?
-En suivant toutes les étapes indiquant là-haut, Je vois que tout marche bien. Donc je peux dire :
-<br />
+En suivant toutes les étapes indiquant là-haut, Je vois que tout marche bien. Donc je peux dire :<br />
 Oui l’application compile correctement <br/>
 ### A-t-on toutes les composantes? 
 Oui
